@@ -2,7 +2,6 @@
 
 Relay moves shared scooters from areas with too many to areas that need more. It plans the van routes. You can watch the vans move and close a road to see the new routes.
 
-This project was made for the Week 14 AI hackathon. The interface is in English.
 
 ![Example city map with zones, van routes and fleet progress](docs/images/city-map.png)
 
@@ -153,5 +152,3 @@ The saved results were checked on **2 December 2026**. See [verification notes](
 | `scripts/`        | Benchmark and browser test commands.        |
 
 The app uses React and Vite. A* finds paths through the road graph. Simulated annealing tries changes to improve the van plans. [Algorithm notes](docs/algorithms.md) explain the steps in more detail.
-
-Development used Codex assistance. The course requirement for a GitLab link in the final presentation still applies to this GitHub copy.
