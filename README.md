@@ -41,13 +41,13 @@ You can also select a road directly on the map using **Choose on map**. Selectin
 
 Choose the settings and edit the number of scooters in each zone.
 
-![Scenario setup with time, traffic, vans and zone stocks](docs/images/scenario-setup.png)
+![Scenario setup with time, traffic, vans and zone stocks](docs/images/scenario-setup-full.png)
 
 ### Van route
 
 See each stop, the action, the arrival time and the load after the stop.
 
-![A van route with pickup and delivery stops](docs/images/van-route.png)
+![A van route with pickup and delivery stops](docs/images/van-route-detail.png)
 
 ## Map points: n0 to n29
 
