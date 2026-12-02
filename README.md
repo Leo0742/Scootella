@@ -35,16 +35,19 @@ Keep the terminal open while using the app. Press **Ctrl+C** there to stop it.
 
 You can also select a road directly on the map using **Choose on map**. Selecting a road only highlights it; the **Close road** or **Reopen road** button applies the change.
 
-<details>
-<summary>See the settings screen and a van route</summary>
+## App screenshots
 
-<p><strong>Scenario setup:</strong> choose the settings and edit the number of scooters in each zone.</p>
-<img src="docs/images/scenario-setup.png" alt="Scenario setup with time, traffic, vans and zone stocks">
+### Scenario setup
 
-<p><strong>Van route:</strong> see each stop, the action, the arrival time and the load after the stop.</p>
-<img src="docs/images/van-route.png" alt="A van route with pickup and delivery stops">
+Choose the settings and edit the number of scooters in each zone.
 
-</details>
+![Scenario setup with time, traffic, vans and zone stocks](docs/images/scenario-setup.png)
+
+### Van route
+
+See each stop, the action, the arrival time and the load after the stop.
+
+![A van route with pickup and delivery stops](docs/images/van-route.png)
 
 ## Map points: n0 to n29
 
