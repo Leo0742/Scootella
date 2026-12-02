@@ -37,6 +37,12 @@ You can also select a road directly on the map using **Choose on map**. Selectin
 
 ## App screenshots
 
+### Operations
+
+View the plan, start the simulation and manage road closures.
+
+![Full Operations page with summary, city map, vans and road controls](docs/images/operations-page.png)
+
 ### Scenario setup
 
 Choose the settings and edit the number of scooters in each zone.
