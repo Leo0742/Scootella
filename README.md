@@ -2,8 +2,9 @@
 
 Relay moves shared scooters from areas with too many to areas that need more. It plans the van routes. You can watch the vans move and close a road to see the new routes.
 
-
 ![Example city map with zones, van routes and fleet progress](docs/images/city-map.png)
+
+Click any picture to open it at full size.
 
 ## Start the app
 
@@ -23,7 +24,7 @@ Open the local address printed in the terminal, usually `http://127.0.0.1:5173`.
 
 Keep the terminal open while using the app. Press **Ctrl+C** there to stop it.
 
-## Try a short demonstration
+## Try the app
 
 1. Open **Scenario setup**. Select **Standard**, **Morning**, **3 vans**, **180 scooters** and **Normal** traffic. Press **Apply changes**.
 2. Open **Operations**. The map and routes appear automatically.
@@ -76,7 +77,7 @@ For example, `n0` is **North homes**, and `n13` is a road junction. Vans can sta
 
 ## Benchmarks
 
-A benchmark is a set of test tasks. We use **two separate sets**. They have different maps and rules, so their results must stay separate.
+A benchmark is a set of test tasks. Our **two test sets** use different maps and rules.
 
 ### 1. Our city tests
 
@@ -84,7 +85,7 @@ These tests use the same city graph as the app: 12 zones and 46 roads. They chec
 
 There are six cases. We run each case three times, with random seeds 14, 41 and 73. A seed makes the random search repeatable. **All 18 runs follow the rules and finish on time.**
 
-The table shows the average of three runs. The **simple plan** is the first greedy plan, before the search tries to improve it. Lower distance is better. Finish time is the time when the last van finishes, in simulated minutes.
+The table shows the average of three runs. The **simple plan** is the first greedy plan, before the search tries to improve it. Lower distance is better. Finish time shows when the last van finishes. Times are simulation minutes.
 
 | Case         | Simple plan (km) | Relay plan (km) | Finish time (min) |
 | ------------ | ---------------: | --------------: | ----------------: |
@@ -117,7 +118,7 @@ It uses straight-line distances, different van capacities and rules for collecti
 | Complete |   386 | No zone has a shortage. All required low-battery scooters are collected. |
 | Partial  |   614 | The routes are valid, but some work is still left.                       |
 
-Complete and partial results are both part of the 1,000 valid results. **Partial is not a full pass.** Some tasks do not have enough scooters to reach every target. We have not proved that all partial tasks are impossible.
+Complete and partial results are both part of the 1,000 valid results. **Partial is not a full pass.** Some inputs do not have enough scooters. Other partial cases may need a better plan.
 
 ![Complete and partial results for easy, medium, hard and special external tasks](docs/images/external-benchmarks.png)
 
@@ -129,7 +130,7 @@ npm run benchmark:zip -- benchmarks.zip
 
 New results go to `reports/imported/`. [Saved external results (CSV)](docs/benchmarks/external-results.csv) show all 1,000 tasks. You can read them without running the ZIP again.
 
-These two sets check different things. Passing a ZIP task does not prove that city traffic or road closures work. Benchmarks run outside the app; there is no benchmark screen in the interface.
+Run both test sets from the terminal.
 
 ### Other checks
 
@@ -142,7 +143,7 @@ The 864-case check is wider than the six city benchmarks above. All 864 cases fi
 
 The saved results were checked on **2 December 2026**. See [verification notes](docs/verification.md) for browser tests and other limits. [Summary data](docs/benchmarks/summary.json) is included with the charts.
 
-## Find your way around the code
+## Code
 
 | Folder            | Contents                                    |
 | ----------------- | ------------------------------------------- |
